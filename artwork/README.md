@@ -1,6 +1,6 @@
 # WinPod artwork
 
-Original vector geometry; no imported icon library, font dependency, or third-party brand mark. All artwork files have transparent backgrounds.
+Original icon geometry; no imported icon library or third-party brand mark. The wordmark uses Inter Bold (700), converted to vector outlines, so there is no runtime font dependency. All artwork files have transparent backgrounds.
 
 - `winpod-logo.svg` — horizontal wordmark for light backgrounds.
 - `winpod-logo-dark.svg` — horizontal wordmark for dark backgrounds.
@@ -17,3 +17,7 @@ Intended for release under CC0 1.0 Universal. By publishing these assets with th
 > To the extent possible under law, the publisher waives all copyright and related or neighboring rights to the WinPod artwork in this directory under CC0 1.0 Universal. https://creativecommons.org/publicdomain/zero/1.0/
 
 CC0 does not waive trademark rights or guarantee third-party clearance. No trademark search has been performed. This dedication concerns the artwork, not the WinPod program or its source code.
+
+## Wordmark typography
+
+Inter Bold, version 4.001 (git-9221beed3), Copyright 2016 The Inter Project Authors. Font source: https://github.com/rsms/inter ; license: https://github.com/rsms/inter/blob/master/LICENSE.txt (SIL OFL 1.1). Only the six glyph outlines forming the wordmark are included as artwork; no font files are distributed. The artwork licensing is independent of the font license, as explained at https://openfontlicense.org/ofl-faq/. The CC0 dedication applies only to rights in the resulting artwork, not to the underlying font software.
